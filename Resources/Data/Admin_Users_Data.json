@@ -1,0 +1,22 @@
+{
+  "user1": {
+    "role": "ESS",
+    "employee": "Timothy Lewis Amiano",
+    "status": "Enabled",
+    "admin_username": "ess_user_010",
+    "admin_password": "Admin@123"
+  },
+  "user2": {
+    "role": "ESS",
+    "employee": "Vinay V Krishna",
+    "status": "Enabled",
+    "admin_username": "ess_user_011",
+    "admin_password": "Admin@123"
+  },
+  "user1_updated": {
+  "role": "Admin",
+  "status": "Disabled",
+  "admin_username": "admin_user_01",
+  "admin_password": "NewAdmin@123"
+}
+}

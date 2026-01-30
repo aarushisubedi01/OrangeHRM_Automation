@@ -1,0 +1,27 @@
+{
+  "valid_login": {
+    "username": "Admin",
+    "password": "admin123",
+    "expected": "success"
+  },
+  "invalid_username": {
+    "username": "wrongUser",
+    "password": "admin123",
+    "expected": "error_banner"
+  },
+  "invalid_password": {
+    "username": "Admin",
+    "password": "wrongPass",
+    "expected": "error_banner"
+  },
+  "empty_username": {
+    "username": "",
+    "password": "admin123",
+    "expected": "required_field"
+  },
+  "empty_password": {
+    "username": "Admin",
+    "password": "",
+    "expected": "required_field"
+  }
+}
